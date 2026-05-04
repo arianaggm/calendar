@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<!-- Reversed iOS client ID for OAuth redirect -->
+				<string>com.googleusercontent.apps.470664360905-on87kge640pkhtsp9lbscmsvppa6tn5e</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>
+
+<!-- 
+  INSTRUCCIONES:
+  1. Abre ios/Runner/Info.plist en Xcode o en tu editor
+  2. Copia el bloque CFBundleURLTypes de arriba y pégalo dentro del <dict> principal
+  3. Esto le dice a iOS a dónde redirigir después del login de Google
+  
+  El URL scheme es el CLIENT ID al revés:
+  470664360905-on87kge640pkhtsp9lbscmsvppa6tn5e.apps.googleusercontent.com
+  →
+  com.googleusercontent.apps.470664360905-on87kge640pkhtsp9lbscmsvppa6tn5e
+-->

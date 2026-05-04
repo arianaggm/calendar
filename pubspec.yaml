@@ -1,0 +1,42 @@
+name: aesthetic_cal
+description: Aesthetic calendar with custom themes and Google Calendar sync.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State management
+  provider: ^6.1.1
+  
+  # Google Fonts (500+ fonts, no manual download)
+  google_fonts: ^6.2.1
+  
+  # Local persistence for themes
+  shared_preferences: ^2.2.2
+  
+  # Google Sign-In (week 2)
+  google_sign_in: ^6.2.1
+  
+  # Google Calendar API (week 2)
+  googleapis: ^13.1.0
+  googleapis_auth: ^1.5.1
+  http: ^1.2.0
+  
+  # Color picker (for custom hex input)
+  flutter_colorpicker: ^1.0.3
+  
+  # Export to image (week 4)
+  screenshot: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
