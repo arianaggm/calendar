@@ -1,58 +1,102 @@
-# Aesthetic Cal 🎨
+# Aesthetic Cal
 
-Calendario con temas completamente personalizables + sincronización con Google Calendar.
+Aesthetic Cal is a cross-platform calendar application built with Flutter. The app focuses on customizable visual themes, monthly and weekly calendar views, and future Google Calendar synchronization.
 
-## Stack
-- Flutter (web + mobile)
-- Google Fonts
-- Google Calendar API v3
-- Provider para state management
+The project was developed as a personal software project to explore Flutter app development, calendar interfaces, state management, and user-centered visual customization.
 
-## Setup semana 1 (datos mock)
+## Features
+
+* Monthly calendar view.
+* Weekly calendar view.
+* Mock event data for early-stage development.
+* Customizable visual themes.
+* Preset color palettes and typography styles.
+* Theme editor for changing the calendar appearance.
+* Provider-based state management.
+* Planned Google Calendar synchronization.
+* Designed for web and mobile deployment.
+
+## Technologies Used
+
+* Flutter
+* Dart
+* Provider
+* Google Fonts
+* Google Calendar API v3
+* Google APIs package
+* Cross-platform UI development
+
+## Project Structure
+
+```text
+lib/
+├── main.dart                  # Application entry point
+├── models/
+│   └── cal_event.dart         # Event model and mock data
+├── theme/
+│   ├── month_theme.dart       # Theme model and preset palettes
+│   └── theme_provider.dart    # Theme state management
+├── screens/
+│   └── calendar_screen.dart   # Main calendar screen
+└── widgets/
+    ├── month_view.dart        # Monthly calendar view
+    ├── week_view.dart         # Weekly calendar view
+    └── theme_editor.dart      # Theme customization bottom sheet
+```
+
+## Included Theme Palettes
+
+| Palette           | Description                                     |
+| ----------------- | ----------------------------------------------- |
+| Amethyst          | Linen, Dolphin, Amethyst, with Playfair Display |
+| Matcha Strawberry | Sage green and pink, with Lato                  |
+| Vanilla           | Cream and coffee tones, with Cormorant Garamond |
+
+## Setup
+
+### 1. Create a Flutter project
 
 ```bash
-# 1. Crear proyecto Flutter
 flutter create aesthetic_cal
 cd aesthetic_cal
+```
 
-# 2. Reemplazar lib/ con los archivos de este proyecto
+### 2. Replace the `lib/` folder
 
-# 3. Instalar dependencias
+Replace the default `lib/` folder with the one provided in this repository.
+
+### 3. Install dependencies
+
+```bash
 flutter pub get
+```
 
-# 4. Correr en web
+### 4. Run on web
+
+```bash
 flutter run -d chrome
+```
 
-# 5. Correr en móvil
+### 5. Run on mobile
+
+```bash
 flutter run
 ```
 
-## Estructura del proyecto
-```
-lib/
-├── main.dart                  # Entry point
-├── models/
-│   └── cal_event.dart         # Modelo de evento + mock data
-├── theme/
-│   ├── month_theme.dart       # Modelo de tema + paletas preset
-│   └── theme_provider.dart    # State management de temas
-├── screens/
-│   └── calendar_screen.dart   # Pantalla principal
-└── widgets/
-    ├── month_view.dart         # Vista mensual
-    ├── week_view.dart          # Vista semanal
-    └── theme_editor.dart       # Bottom sheet para editar tema
-```
+## Google Calendar Sync Plan
 
-## Semana 2 — Google Calendar sync
+Google Calendar integration is planned through the Google Calendar API v3.
 
-1. Crear proyecto en [Google Cloud Console](https://console.cloud.google.com)
-2. Habilitar **Google Calendar API**
-3. Crear credenciales OAuth 2.0 (tipo: Web + Android/iOS)
-4. Agregar `client_id` en la app
-5. Implementar `CalendarService` usando el package `googleapis`
+Planned setup:
 
-### Scopes necesarios
+1. Create a project in Google Cloud Console.
+2. Enable Google Calendar API.
+3. Create OAuth 2.0 credentials for Web, Android, and/or iOS.
+4. Add the `client_id` to the app.
+5. Implement a `CalendarService` using the `googleapis` package.
+
+Required scopes:
+
 ```dart
 const scopes = [
   'https://www.googleapis.com/auth/calendar.readonly',
@@ -60,13 +104,36 @@ const scopes = [
 ];
 ```
 
-## Paletas incluidas
-- **Amethyst** — Linen / Dolphin / Amethyst · Playfair Display
-- **Matcha Strawberry** — Verde sage / Rosa · Lato  
-- **Vanilla** — Crema / Café · Cormorant Garamond
-
 ## Roadmap
-- [x] Semana 1: Vista mensual + semanal, theme engine, mock data
-- [ ] Semana 2: Google Calendar OAuth + leer/crear eventos
-- [ ] Semana 3: Color picker hex, font picker completo, paletas por mes
-- [ ] Semana 4: Export a imagen, animaciones, polish final
+
+* Week 1: Monthly view, weekly view, theme engine, and mock data.
+* Week 2: Google Calendar OAuth, read events, and create events.
+* Week 3: Hex color picker, full font picker, and monthly palettes.
+* Week 4: Image export, animations, and final UI polish.
+
+## Learning Outcomes
+
+Through this project, I practiced:
+
+* Building cross-platform applications with Flutter.
+* Structuring a Flutter project into models, screens, widgets, and theme logic.
+* Managing application state with Provider.
+* Designing customizable UI components.
+* Creating reusable calendar widgets.
+* Planning integration with external APIs.
+* Building user-centered productivity tools.
+
+## Possible Improvements
+
+* Add screenshots or GIFs of the monthly and weekly views.
+* Add a demo section with example themes.
+* Complete Google Calendar OAuth integration.
+* Add recurring event support.
+* Add local data persistence.
+* Add unit/widget tests.
+* Add responsive layout improvements for desktop and tablet.
+* Publish a release build for web or Android.
+
+## Notes
+
+This project is currently under development. Some features are implemented with mock data, while Google Calendar synchronization is planned as a future integration.
