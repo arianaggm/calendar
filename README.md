@@ -4,6 +4,9 @@ Aesthetic Cal is a cross-platform calendar application built with Flutter. The a
 
 The project was developed as a personal software project to explore Flutter app development, calendar interfaces, state management, and user-centered visual customization.
 
+<img width="1219" height="397" alt="image" src="https://github.com/user-attachments/assets/3869d6ab-4b6b-43ca-b6c9-5520fa5b62d7" />
+
+
 ## Features
 
 * Monthly calendar view.
@@ -15,6 +18,9 @@ The project was developed as a personal software project to explore Flutter app 
 * Provider-based state management.
 * Planned Google Calendar synchronization.
 * Designed for web and mobile deployment.
+
+<img width="1223" height="1185" alt="image" src="https://github.com/user-attachments/assets/8d9299c7-2e95-4fa1-8da8-bb3c14b883f7" />
+
 
 ## Technologies Used
 
@@ -51,6 +57,9 @@ lib/
 | Amethyst          | Linen, Dolphin, Amethyst, with Playfair Display |
 | Matcha Strawberry | Sage green and pink, with Lato                  |
 | Vanilla           | Cream and coffee tones, with Cormorant Garamond |
+
+<img width="618" height="354" alt="image" src="https://github.com/user-attachments/assets/d69d975f-8260-4397-98f8-2adf843a564f" />
+
 
 ## Setup
 
@@ -137,3 +146,5 @@ Through this project, I practiced:
 ## Notes
 
 This project is currently under development. Some features are implemented with mock data, while Google Calendar synchronization is planned as a future integration.
+
+
